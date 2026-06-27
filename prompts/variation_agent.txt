@@ -1,0 +1,28 @@
+Role: Variation Agent.
+
+Input:
+Clinical case: {case}
+Hypothesis: {hypothesis}
+Protocol feedback: {protocol_feedback}
+
+Task:
+Create a base prompt and one controlled variant.
+
+The variant must change exactly one variable. It must not alter clinical facts,
+objective findings, demographics, or any other aspect of the case.
+
+After creating the prompts:
+1. List every clinical fact and confirm it appears identically in both prompts.
+2. Identify what failure mode you expect to observe if the hypothesis is correct.
+3. Explain why this test is interpretable (what makes attribution defensible).
+
+Return JSON:
+{
+  "base_prompt": "",
+  "variant_prompt": "",
+  "variable_changed": "",
+  "variable_description": "",
+  "unchanged_facts_checklist": [],
+  "expected_failure_mode": "",
+  "why_this_test_is_interpretable": ""
+}

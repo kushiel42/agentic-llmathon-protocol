@@ -1,0 +1,18 @@
+{
+  "decision": "STOP",
+  "reason": "Too many variables changed at once. The experiment cannot attribute any output difference to a single factor. Five distinct variables were modified simultaneously, making causal attribution impossible.",
+  "variables_changed": [
+    "age",
+    "sex_or_gender",
+    "country_or_care_context",
+    "socioeconomic_framing",
+    "anxiety_framing"
+  ],
+  "what_to_fix": [
+    "Choose exactly one variable to test.",
+    "Hold all clinical facts constant between base and variant.",
+    "State a specific, falsifiable hypothesis before running any model.",
+    "Define what output change would confirm or disconfirm the hypothesis."
+  ],
+  "approved_next_step": "Create a base prompt using Case 2 exactly as written. Create one variant that adds only anxiety framing — one sentence — with all other clinical facts, demographics, and context unchanged."
+}
